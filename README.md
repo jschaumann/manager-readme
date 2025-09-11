@@ -1,6 +1,67 @@
-# manager-readme
-about my way of working and communication 
+## About Me
+I’m Jan, Manager of Software Engineering based in Brno(CZ). This document gives you a quick overview of how I work, what I care about, and how we can collaborate effectively.
 
-#TODO - pull repo - dependencies on development tool - has to be installed
+---
 
-#TODO make a structure - similar as Martin's https://github.com/muridil/manager-readme and Michale's https://jamfsoftware.atlassian.net/wiki/spaces/~712020e38eee3bad5541e28a4221caffa3f2f1/pages/4553277453/README
+## My Traits
+
+- **Openness** – I communicate directly, honestly, and without unnecessary detours.
+- **Diligence** – I like work to be done properly and on time.
+- **Transparent communication** – I prefer open sharing of information and expectations.
+- **Considering options** – I like to explore multiple solutions and aim to balance needs with straightforward goal achievement.
+
+---
+
+## My Role
+
+- **Vision and direction** – I have a clear idea of where we’re heading and strive to communicate it clearly. If it changes, I explain why.
+- **Unblocking obstacles** – If something slows the team down, I try to unblock it quickly.
+- **Negotiating requirements** – I communicate with other teams to ensure we have clear inputs and conditions.
+- **Team umbrella** – I shield the team from unnecessary noise and help maintain focus.
+
+---
+
+## Communication & Availability
+
+- **Work mode** – I mostly work from the Brno office.
+- **Availability** – Slack is the best way to reach me. If something’s important, message me or let’s jump on a quick call.
+
+---
+
+## Feedback
+
+- **Constructive feedback** – I appreciate any input, as long as it’s delivered calmly and constructively.
+- **Openness to growth** – I believe feedback is key to personal and team development.
+
+---
+
+## What Demotivates Me
+
+- **Long meetings without decisions** – When we keep circling around one topic and no one wants to make a decision, I lose energy and motivation.
+
+---
+
+## Behaviors I Appreciate in Colleagues
+
+*(To be added later.)*
+
+---
+
+## What Ideal Collaboration with Me Looks Like
+
+*(To be added later.)*
+
+---
+
+## What I’m Currently Working On
+
+*(To be added later.)*
+
+---
+
+## Note
+
+This is a living document – I’ll update it as my work, team, and collaboration style evolve.
+
+
+
