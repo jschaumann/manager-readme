@@ -3,7 +3,7 @@ I’m Jan, Manager of Software Engineering based in Brno(CZ). This document give
 
 ---
 
-## My Traits
+## My Characteristics
 
 - **Openness** – I communicate directly, honestly, and without unnecessary detours.
 - **Diligence** – I like work to be done properly and on time.
