@@ -49,7 +49,12 @@ I’m Jan, Manager of Software Engineering based in Brno(CZ). This document give
 
 ## What Ideal Collaboration with Me Looks Like
 
-*(To be added later.)*
+
+I'm open to new ideas on how to solve a specific problem – I expect constructive discussion and decisions based on measurable inputs. Once we agree on a solution, it should be clearly documented, including who is doing what and by when.
+
+If possible, I prefer sharing progress with the team along the way to ensure we’re on the right track. If we hit a blocker, it’s okay to revisit the design and even change the scope or expectations – as long as the team agrees.
+
+What doesn’t work well is leaving everything to the last minute and then just saying “it can’t be done.” Instead, I value early and specific communication about what’s not working.
 
 ---
 
