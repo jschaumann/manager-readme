@@ -54,11 +54,11 @@ What doesn’t work well is leaving everything to the last minute and then just 
 
 ## What I’m Currently Working On
 
-- **Handover Mars team from Michal 
-- **Absorbing end-point security art scope
-- **Preparation for PI 25.4
-- **Tracking the committed scope for PI 25.3 which has to be demonstrate on JNUC 
-- **On-bording trains
+- Handover Mars team from Michal 
+- Absorbing end-point security art scope
+- Preparation for PI 25.4
+- Tracking the committed scope for PI 25.3 which has to be demonstrate on JNUC 
+- On-bording trains
 
 
 ---
