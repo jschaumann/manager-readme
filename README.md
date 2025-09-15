@@ -41,12 +41,6 @@ I’m Jan, Manager of Software Engineering based in Brno(CZ). This document give
 
 ---
 
-## Behaviors I Appreciate in Colleagues
-
-*(To be added later.)*
-
----
-
 ## What Ideal Collaboration with Me Looks Like
 
 
@@ -60,7 +54,12 @@ What doesn’t work well is leaving everything to the last minute and then just 
 
 ## What I’m Currently Working On
 
-*(To be added later.)*
+- **Handover Mars team from Michal 
+- **Absorbing end-point security art scope
+- **Preparation for PI 25.4
+- **Tracking the committed scope for PI 25.3 which has to be demonstrate on JNUC 
+- **On-bording trains
+
 
 ---
 
